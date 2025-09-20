@@ -39,6 +39,7 @@ services:
       SPRING_PROFILES_ACTIVE: docker
       TZ: UTC
       JAVA_TOOL_OPTIONS: "-XX:+UseContainerSupport -XX:MaxRAMPercentage=75 -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=*:5005"
+      JWT_SECRET: ${JWT_SECRET}
     ports:
       - "8080:8080"
       - "5005:5005"
